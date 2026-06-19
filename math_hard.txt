@@ -1,0 +1,120 @@
+Solve: (3^2 x 4) + 5
+A) 41
+B) 36
+C) 50
+D) 29
+ANSWER: A
+What is the value of (144)^1/2?
+A) 10
+B) 12
+C) 14
+D) 16
+ANSWER: B
+Solve: 2x + 5 = 19
+A) x = 6
+B) x = 7
+C) x = 5
+D) x = 8
+ANSWER: A
+If a triangle has angles 50 and 60, what is the third angle?
+A) 80
+B) 70
+C) 90
+D) 60
+ANSWER: B
+What is the LCM of 12, 15, and 20?
+A) 120
+B) 60
+C) 180
+D) 240
+ANSWER: A
+Simplify: (4/5) / (2/3)
+A) 6/5
+B) 10/6
+C) 12/10
+D) 6/7
+ANSWER: A
+Solve: 5^3 − 2^3
+A) 117
+B) 100
+C) 125
+D) 98
+ANSWER: B
+What is the area of a circle with radius 7?
+A) 144
+B) 154
+C) 132
+D) 168
+ANSWER: B
+Solve: 3(x - 4) = 21
+A) x = 11
+B) x = 7
+C) x = 9
+D) x = 12
+ANSWER: A
+What is the cube root of 343?
+A) 5
+B) 6
+C) 7
+D) 8
+ANSWER: C
+Solve: (8 x 6) - (4^2)
+A) 32
+B) 40
+C) 44
+D) 28
+ANSWER: B
+If a car travels 150 km in 3 hours, what is its speed?
+A) 60 km/h
+B) 40 km/h
+C) 55 km/h
+D) 50 km/h
+ANSWER: A
+Simplify: 2/3 + 5/6
+A) 1
+B) 1/2
+C) 7/6
+D) 3/4
+ANSWER: C
+Solve the sequence: 2, 6, 12, 20, 30, ___
+A) 40
+B) 42
+C) 36
+D) 45
+ANSWER: B
+What is the value of 7 x 7 x 7 x 7?
+A) 2401
+B) 2800
+C) 2100
+D) 3430
+ANSWER: A
+Solve: (18 / 3) + (4 x 2)
+A) 12
+B) 14
+C) 10
+D) 16
+ANSWER: B
+If the radius is doubled, the area of the circle becomes:
+A) Double
+B) Triple
+C) Quadruple
+D) Half
+ANSWER: C
+Solve: 9x - 27 = 0
+A) x = 3
+B) x = 6
+C) x = 2
+D) x = 1
+ANSWER: A
+Find the median of: 5, 12, 9, 15, 3, 8
+A) 8.5
+B) 9
+C) 10
+D) 7.5
+ANSWER: A
+Simplify: (3/4) x (8/9)
+A) 2/3
+B) 1/2
+C) 3/5
+D) 4/9
+ANSWER: A

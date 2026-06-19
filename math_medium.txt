@@ -1,0 +1,121 @@
+What is 12 x 3?
+A) 36
+B) 30
+C) 33
+D) 26
+ANSWER: A
+What is 45 / 5?
+A) 10
+B) 15
+C) 9
+D) 8
+ANSWER: C
+What is the value of 7^2?
+A) 49
+B) 14
+C) 21
+D) 56
+ANSWER: A
+What is the next number in the sequence: 3, 6, 9, 12, ___?
+A) 15
+B) 14
+C) 18
+D) 13
+ANSWER: A
+What is 90 - 27?
+A) 73
+B) 53
+C) 63
+D) 57
+ANSWER: C
+Simplify: 4 x (3 + 2)
+A) 14
+B) 20
+C) 24
+D) 18
+ANSWER: B
+What is 25% of 40?
+A) 15
+B) 20
+C) 10
+D) 5
+ANSWER: C
+What is the perimeter of a square with side 6?
+A) 18
+B) 20
+C) 24
+D) 30
+ANSWER: C
+What is 8 x 7?
+A) 54
+B) 56
+C) 48
+D) 49
+ANSWER: B
+What is the value of 100 / 4?
+A) 40
+B) 20
+C) 25
+D) 30
+ANSWER: C
+What is the area of a rectangle with length 10 and width 4?
+A) 30
+B) 40
+C) 50
+D) 14
+ANSWER: B
+What is the HCF of 12 and 18?
+A) 6
+B) 12
+C) 3
+D) 9
+ANSWER: A
+What is 2^3?
+A) 6
+B) 8
+C) 4
+D) 9
+ANSWER: B
+Solve: 15 + 4 x 5
+A) 95
+B) 35
+C) 30
+D) 20
+ANSWER: B
+What is 3/4 of 20?
+A) 10
+B) 15
+C) 12
+D) 18
+ANSWER: C
+Which number is prime?
+A) 9
+B) 15
+C) 11
+D) 21
+ANSWER: C
+What is 6^4?
+A) 1296
+B) 625
+C) 256
+D) 216
+ANSWER: A
+Mean of: 4, 6, 10, 8
+A) 8
+B) 7
+C) 6
+D) 5
+ANSWER: B
+Solve: 5x = 35
+A) x = 10
+B) x = 6
+C) x = 5
+D) x = 7
+ANSWER: D
+What is the value of 15% of 200?
+A) 35
+B) 40
+C) 25
+D) 30
+ANSWER: D
+

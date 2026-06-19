@@ -1,0 +1,120 @@
+What is 2 + 3?
+A) 4
+B) 5
+C) 6
+D) 3
+ANSWER: B
+What is 5 - 2?
+A) 2
+B) 4
+C) 3
+D) 1
+ANSWER: C
+What is 1 + 1?
+A) 2
+B) 3
+C) 1
+D) 0
+ANSWER: A
+How many sides does a triangle have?
+A) 4
+B) 6
+C) 3
+D) 2
+ANSWER: C
+What is 10 - 7?
+A) 1
+B) 2
+C) 3
+D) 4
+ANSWER: C
+What is 4 + 4?
+A) 6
+B) 9
+C) 8
+D) 7
+ANSWER: C
+What is 6 - 1?
+A) 7
+B) 4
+C) 5
+D) 6
+ANSWER: C
+Which number is the largest?
+A) 2
+B) 5
+C) 1
+D) 3
+ANSWER: B
+What is 3 + 3?
+A) 8
+B) 5
+C) 6
+D) 7
+ANSWER: C
+What is 9 - 5?
+A) 3
+B) 7
+C) 2
+D) 4
+ANSWER: D
+How many legs does a square have?
+A) 3
+B) 4
+C) 5
+D) 2
+ANSWER: B
+What is 7 + 1?
+A) 6
+B) 9
+C) 8
+D) 7
+ANSWER: C
+What comes after 8?
+A) 7
+B) 10
+C) 6
+D) 9
+ANSWER: D
+What is 5 + 3?
+A) 7
+B) 9
+C) 8
+D) 6
+ANSWER: C
+What is 8 - 3?
+A) 4
+B) 6
+C) 2
+D) 5
+ANSWER: D
+What is 0 + 4?
+A) 3
+B) 4
+C) 2
+D) 5
+ANSWER: B
+How many sides does a square have?
+A) 3
+B) 4
+C) 5
+D) 6
+ANSWER: B
+What is 3 + 1?
+A) 4
+B) 3
+C) 5
+D) 2
+ANSWER: A
+What is 7 - 4?
+A) 1
+B) 2
+C) 4
+D) 3
+ANSWER: D
+Which number is smaller?
+A) 9
+B) 2
+C) 8
+D) 6
+ANSWER: B
